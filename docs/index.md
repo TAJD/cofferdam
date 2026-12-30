@@ -16,6 +16,10 @@ hero:
       link: /cofferdam/checks.json
 ---
 
+::: warning Deprecated
+**Cofferdam is deprecated and no longer maintained.** No further releases, fixes or security updates are planned, and issues and pull requests will not be reviewed. Existing releases remain available.
+:::
+
 A software-architecture analyser for TypeScript with a Rust core. Layer rules,
 frozen boundaries, import invariants and complexity budgets are declared once in
 `cofferdam.invariants.toml`, enforced in CI, and handed to AI coding agents

@@ -1,5 +1,8 @@
 # cofferdam
 
+> [!WARNING]
+> **Cofferdam is deprecated and no longer maintained.** No further releases, fixes or security updates are planned, and issues and pull requests will not be reviewed. Existing releases remain available.
+
 > One command tells your agent what it needs to know before it touches your repo — and guarantees the debt only goes down.
 
 Cofferdam is a software-architecture analyzer for TypeScript with a Rust core.
